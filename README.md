@@ -28,16 +28,6 @@ Projeto de Programação Orientada a Objetos (Java 25 LTS), feito para a avalia�
 
 Os limites de duração e funcionamento são definidos nas subclasses e acessados pelo gerenciador por polimorfismo. A antecedência mínima é o requisito desejado do capítulo 14.
 
-## Como compilar e executar
-Na pasta principal do projeto:
-
-```
-javac -d out $(find src -name '*.java')
-java -cp out br.edu.ifpe.reservas.app.App
-```
-
-É necessário Java 25 ou versão compatível com `record` e `Path.of`.
-
 ## Organização
 - `modelo`: áreas, reservas, interface e record de resumo.
 - `excecao`: exceções personalizadas.
